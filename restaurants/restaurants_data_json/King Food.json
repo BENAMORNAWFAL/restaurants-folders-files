@@ -1,0 +1,860 @@
+
+	{
+		"id": "R0005",
+		"description": "Un restaurant de fast food à Douz City",
+		"categoryId": "01",
+		"image": "https://scontent.ftun10-1.fna.fbcdn.net/v/t1.6435-9/107710875_104219984702621_2293778645724603627_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=Wtx6F7U5rYYQ7kNvgFfCZen&_nc_oc=AdiADEQdP2ohWQ_K64AB7pYAS2EIhVfzW1MojqYBo_sWS5XR8uEtM5pFhiRl4LZDTiE&_nc_zt=23&_nc_ht=scontent.ftun10-1.fna&_nc_gid=AkVFl-p2OOz0hv4q_eShdlw&oh=00_AYB5b-YH3MnL-EXqXgNLzsSwAzrujvh9vE7iE7rH6GhbcQ&oe=67D31C67",
+		"location": "Douz, Kebili Governorate, Tunisia",
+	"connected": false,
+		"workHours": {
+			"timeClose": "10 PM",
+			"dayStart": "Monday",
+			"timeOpen": "10 AM",
+			"dayEnd": "Saturday "
+		},
+		"dishes": [
+			{
+				"id": 0,
+				"name": "Sandwich Escalope",
+				"price": 6,
+				"description": "Sandwich au Escalope",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+			},
+			{
+				"id": 1,
+				"name": "Sandwich Chawerma",
+				"price": 6,
+				"description": "Sandwich au Chawerma",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+			},
+			{
+				"id": 2,
+				"name": "Sandwich Kebda",
+				"price": 6,
+				"description": "Sandwich au Kebda",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+			},
+			{
+				"id": 3,
+				"name": "Sandwich Kafteji",
+				"price": 3,
+				"description": "Sandwich au Kafteji (ouef)",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+			},
+			{
+				"id": 4,
+				"name": "Tabouna Escalope",
+				"price": 6,
+				"description": "Tabouna au Escalope",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+			},
+			{
+				"id": 5,
+				"name": "Tabouna Chawerma",
+				"price": 6,
+				"description": "Tabouna au Chawerma",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+			},
+			{
+				"id": 6,
+				"name": "Tabouna Kebda",
+				"price": 6,
+				"description": "Tabouna au Kebda",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+			},
+			{
+				"id": 7,
+				"name": "Tabouna Kafteji",
+				"price": 3,
+				"description": "Tabouna au Kafteji (ouef)",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+			},
+            {
+                "id": 8,
+				"name": "Mlawi Omlette",
+				"price": 3,
+				"description": "Mlawi avec Omlette",
+                "options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+            },
+            {
+                "id": 9,
+				"name": "Mlawi Kwika",
+				"price": 3,
+				"description": "Mlawi avec Kwika",
+                "options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+            },
+            {
+                "id": 10,
+				"name": "Mlawi Salami",
+				"price": 3.5,
+				"description": "Mlawi avec slami",
+                "options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+            },
+            {
+                "id": 11,
+				"name": "Mlawi Escalope",
+				"price": 6,
+				"description": "Mlawi avec Escalope",
+                "options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+            },
+            {
+                "id": 12,
+				"name": "Mlawi chawarma",
+				"price": 6,
+				"description": "Mlawi avec chawerma",
+                "options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+            },
+            {
+                "id": 13,
+				"name": "Mlawi Kebda",
+				"price": 6,
+				"description": "Mlawi avec Kebda",
+                "options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+            },
+            {
+                "id": 14,
+				"name": "Mlawi Spéciale",
+				"price": 7.5,
+				"description": "Mlawi avec slami",
+                "options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					},
+                    {
+                        "name": "Frit",
+                        "additionalPrice": 1.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Oeuf",
+                        "additionalPrice": 0.7,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage",
+                        "additionalPrice": 0.5,
+                        "status": false
+                    },
+                    {
+                        "name": "Fromage Slice",
+                        "additionalPrice": 0.6,
+                        "status": false
+                    }
+				],
+				"image": ""
+            },
+            {
+				"id": 15,
+				"name": "Soda Canette 33cl",
+				"price": 2,
+				"description": "Canette Gazouze 33cl",
+				"options": [],
+				"image": ""
+			},
+			{
+				"id": 16,
+				"name": "Eau minérale 1L",
+				"price": 1.5,
+				"description": "Eau minérale 1 Litre",
+				"options": [],
+				"image": ""
+			},
+			{
+				"id": 17,
+				"name": "Eau minérale 0.5L",
+				"price": 0.8,
+				"description": "Eau minérale 0.5 Litre",
+				"options": [],
+				"image": ""
+			}
+			
+		],
+		"averageRating": 0,
+		"name": "King Food",
+		"latitude": 33.463320, 
+		"longitude": 9.023385,
+		"totalReviews": 0,
+		"reviews": [],
+		"totalRatings": 0,
+		"rating": 0
+	}

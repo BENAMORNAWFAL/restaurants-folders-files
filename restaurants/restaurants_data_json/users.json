@@ -1,0 +1,591 @@
+[
+  {
+    "id": "2CI275sQg6LMgz3zCFN2",
+    "adress": "Douz, kebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.458158,
+    "longitude": 9.022069,
+    "name": "Pezzarie Marina",
+    "phone": "+21652147426",
+    "userName": "Walid ben Hamed",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785846,
+      "_nanoseconds": 152000000
+    },
+    "token": "evkdR9ujSKixdN116O1HH5:APA91bGqw_VK7zYdxqcTphsWnbWndYEbSO3yIIBi0r5NWzr5r5BD61HnwFtuI6nZIVe9EAmeSpHfnnmV3UiyhZnFEY_HgMfwErmPqKLeCAPJ6YQ5hnHYEKw",
+    "phoneNumber": "+21652147426"
+  },
+  {
+    "id": "2pQ4vxU0BaTGth063O7h",
+    "type": "client",
+    "phoneNumber": "+21658126440",
+    "selectedGender": "Male",
+    "connected": true,
+    "address": "El Golâa, Kébili, Tunisie",
+    "token": "",
+    "latitude": 33.4858249,
+    "name": "nawfal",
+    "longitude": 9.0182074,
+    "updated_at": {
+      "_seconds": 1759083210,
+      "_nanoseconds": 830000000
+    }
+  },
+  {
+    "id": "664JtzaiS0ELNvdSIXBT",
+    "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.454713,
+    "longitude": 9.022972,
+    "phone": "+21690124494",
+    "userName": "Amin Ben Mabrouk",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "token": "c9mQ2UlVRGOV1sJ2DTB0XP:APA91bFJ6b1PkJspdl3V0qJXKe5MwNc0l44ME306-E1Ivh_o_mXXhyYJxUun62900trCYhZskdRDI3Fqm3TXYYgZwcLP3VQz-dzpDJK3z1j8OYq1B2cRSlQ",
+    "updated_at": {
+      "_seconds": 1758576526,
+      "_nanoseconds": 224000000
+    },
+    "phoneNumber": "+21690124494",
+    "name": "nawfal test"
+  },
+  {
+    "id": "7QEyT04Xo54sTXKcx4yi",
+    "adress": "Douz, kebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.460901,
+    "longitude": 9.024107,
+    "name": "Planet Food",
+    "userName": "Abdallah Belhaj",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "phone": "+21698211944",
+    "phoneNumber": "+21698211944",
+    "token": "fyjnQuxyQnii5IOMkREayP:APA91bH8GXnC04H_i0RvQm2J1kTLuwlupnN7Px7L7Krc-6_wsXeJ1g90BtUgaQBhMWr6ceEwoKcmXF9z1DF6GoS_sxEOirIEp6d4XKd48KIa7Hz-HedH6jw",
+    "updated_at": {
+      "_seconds": 1759578791,
+      "_nanoseconds": 810000000
+    }
+  },
+
+  {
+    "id": "8YF7VDcjnQ7fTbYCBOhU",
+    "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.458546,
+    "longitude": 9.027045,
+    "name": "La Casa Plus",
+    "phone": "+",
+    "phoneNumber": "+",
+    "userName": "Housem Smeda",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785900,
+      "_nanoseconds": 282000000
+    }
+  },
+  {
+    "id": "ACS9t1BiTGYUMprcCB6M",
+    "adress": "Douz, kebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.456435,
+    "longitude": 9.024574,
+    "name": "Al Walima",
+    "phone": "+21626001727",
+    "phoneNumber": "+21626001727",
+    "userName": "Ragheb Ben Nasar",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785910,
+      "_nanoseconds": 929000000
+    }
+  },
+  {
+    "id": "NAo4ily3xF2sVwZfywsv",
+    "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.458024,
+    "longitude": 9.021865,
+    "name": "Restaurant Atef",
+    "phoneNumber": "+21696397389",
+    "userName": "Atef Toumi",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "phone": "+21696397389",
+    "token": "fLtG4_rqS2WxYhFkUudLeT:APA91bHksUPqWEq-pO7KMrCc_yW7U7OOxRxx_RPOqWgvNZ3v7rgZmLCMsTOk9ugpUZzxsXPxGlAUXrB3EONe8j3tRTeWBAkianmvB7zPyna_7cZp94euiQI",
+    "updated_at": {
+      "_seconds": 1758799125,
+      "_nanoseconds": 827000000
+    }
+  },
+  {
+    "id": "NrZIgT88XpvStm2UIcEv",
+    "adress": "Douz, kebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 0,
+    "longitude": 0,
+    "name": "Zone Familiale",
+    "phone": "+21694929575",
+    "phoneNumber": "+21694929575",
+    "userName": "Abdallah ZefZef",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785932,
+      "_nanoseconds": 690000000
+    }
+  },
+  {
+    "id": "OeYburpaCas5VneH62We",
+    "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.458189,
+    "longitude": 9.026592,
+    "name": "Oriental",
+    "phone": "+21620380880",
+    "phoneNumber": "+21620380880",
+    "userName": "Mr Jalel",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785942,
+      "_nanoseconds": 849000000
+    }
+  },
+  {
+    "id": "SftFu0ij0hRDAgpKpI0u",
+    "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.457064,
+    "longitude": 9.024676,
+    "name": "Complexe Dyar Zmen",
+    "phone": "+21620380880",
+    "phoneNumber": "+21620380880",
+    "userName": "Mm Walaa",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785952,
+      "_nanoseconds": 226000000
+    }
+  },
+  {
+    "id": "TYUeav6PkU47V8CyoT7j",
+    "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.456936,
+    "longitude": 9.024799,
+    "name": "La Casa",
+    "phone": "+21620168988",
+    "phoneNumber": "+21620168988",
+    "userName": "Housem Smeda",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785961,
+      "_nanoseconds": 889000000
+    }
+  },
+
+  {
+    "id": "j68VK00wH3kEONPHO98A",
+    "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.456848,
+    "longitude": 9.024385,
+    "name": "Marella",
+    "phone": "+21692322687",
+    "phoneNumber": "+21692322687",
+    "userName": "Aymen Karim",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785973,
+      "_nanoseconds": 538000000
+    }
+  },
+  {
+    "id": "myDGqblv6yMbUzzKwnjS",
+    "adress": "Douz, kebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.468078,
+    "longitude": 8.97711,
+    "name": "Restaurant ElBey",
+    "phone": "",
+    "phoneNumber": "",
+    "userName": "Sadok Elbey",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785984,
+      "_nanoseconds": 442000000
+    }
+  },
+  {
+    "id": "v6IpPXkekYZuYw3TC98G",
+    "adress": "Douz, kebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.459241,
+    "longitude": 9.021275,
+    "name": "Magic Food",
+    "phone": "+21695889305",
+    "phoneNumber": "+21695889305",
+    "userName": "Fedi Bettaeb",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757785993,
+      "_nanoseconds": 626000000
+    }
+  },
+  
+  {
+    "id": "vQ4207LoxaEN1hZS4k1t",
+    "adress": "El Golâa, kebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.483608,
+    "longitude": 9.005998,
+    "name": "Big Food",
+    "phone": "+21694957357",
+    "phoneNumber": "+21694957357",
+    "userName": "Aymen Karim",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757786002,
+      "_nanoseconds": 690000000
+    }
+  },
+  {
+    "id": "yeyCpHladFSNuhSF0FHG",
+    "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+    "connected": true,
+    "currentOrder": "",
+    "latitude": 33.463309,
+    "longitude": 9.023357,
+    "name": "King Food",
+    "phone": "+21693998730",
+    "phoneNumber": "+21693998730",
+    "userName": "Jihed Khalfallah",
+    "rating": 0,
+    "reviews": [
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      },
+      {
+        "comment": "",
+        "rating": 0,
+        "timestamp": "",
+        "userName": ""
+      }
+    ],
+    "selectedGender": "Male",
+    "status": "available",
+    "statusAvailable": true,
+    "token": "",
+    "totalRatings": 0,
+    "totalReviews": 0,
+    "type": "restaurant",
+    "updated_at": {
+      "_seconds": 1757786012,
+      "_nanoseconds": 586000000
+    }
+  }
+]

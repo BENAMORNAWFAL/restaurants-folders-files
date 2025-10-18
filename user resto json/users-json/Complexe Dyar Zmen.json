@@ -1,0 +1,35 @@
+{
+  "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+  "connected": true,
+  "currentOrder": "",
+  "latitude": 33.457064, 
+  "longitude": 9.024676,
+  "name": "Complexe Dyar Zmen",
+  "phone": "+21620380880",
+  "phoneNumber": "+21620380880",
+  "userName":"Mm Walaa",
+  "rating": 0,
+  "reviews": [
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    },
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    }
+  ],
+  "selectedGender": "Male",
+  "status": "available",
+  "statusAvailable": true,
+  "token": "",
+  "totalRatings": 0,
+  "totalReviews": 0,
+  "type": "restaurant",
+    "updated_at": "2025-09-02T14:35:20+01:00"
+
+}

@@ -1,0 +1,312 @@
+
+	{
+		"id": "R0001",
+		"description": "Un restaurant de cuisine variée situé à Douz City",
+		"categoryId": "01",
+		"image": "https://scontent.ftun10-1.fna.fbcdn.net/v/t1.6435-9/107710875_104219984702621_2293778645724603627_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=Wtx6F7U5rYYQ7kNvgFfCZen&_nc_oc=AdiADEQdP2ohWQ_K64AB7pYAS2EIhVfzW1MojqYBo_sWS5XR8uEtM5pFhiRl4LZDTiE&_nc_zt=23&_nc_ht=scontent.ftun10-1.fna&_nc_gid=AkVFl-p2OOz0hv4q_eShdlw&oh=00_AYB5b-YH3MnL-EXqXgNLzsSwAzrujvh9vE7iE7rH6GhbcQ&oe=67D31C67",
+		"location": "Douz, Kebili Governorate, Tunisia",
+		"workHours": {
+			"timeClose": "9 PM",
+			"dayStart": "Monday",
+			"timeOpen": "10 AM",
+			"dayEnd": "Saturday "
+		},
+		"dishes": [
+			{
+				"id": 0,
+				"name": "Salade Machouia",
+				"price": 5,
+				"description": "Une salade traditionnelle de la cuisine tunisienne ",
+				"options": [],
+				"image": "https://lepanier.net/wp-content/uploads/2020/02/SLATA-MECHOUIA-scaled.jpg"
+			},
+			{
+				"id": 1,
+				"name": "Salade Tunisienne",
+				"price": 5,
+				"description": "Une salade originaire de Tunisie et préparée à base d'oignons, poivrons, concombres et tomates",
+				"options": [],
+				"image": "https://www.mesbonnesrecettes.com/wp-content/uploads/2022/08/salade-tunisienne.jpg"
+			},
+			{
+				"id": 2,
+				"name": "Salade de Tomate",
+				"price": 5,
+				"description": "Une salade originaire de Tunisie et préparée à base d'oignons, poivrons, concombres et tomates",
+				"options": [],
+				"image": "https://www.istockphoto.com/fr/photo/salade-vietnamienne-fra%C3%AEche-avec-l%C3%A9gumes-sur-fond-noir-vue-lat%C3%A9rale-gm1458948771-493423033?searchscope=image%2Cfilm"
+			},
+			{
+				"id": 3,
+				"name": "Omelette",
+				"price": 5,
+				"description": "Une salade traditionnelle de la cuisine tunisienne ",
+				"options": [],
+				"image": "https://www.istockphoto.com/fr/photo/salade-vietnamienne-fra%C3%AEche-avec-l%C3%A9gumes-sur-fond-noir-vue-lat%C3%A9rale-gm1458948771-493423033?searchscope=image%2Cfilm"
+			},
+			{
+				"id": 4,
+				"name": "Poulet Roti",
+				"price": 10,
+				"description": "Une poulet cuit dans une rôtissoire, un four, un barbecue",
+				"options": [],
+				"image": "https://www.seriouseats.com/thmb/62C5AF0vZARvMMCvnVtysgY5Nss=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__recipes__images__20100728-mojo-chicken-aa66a1a4de734fa89fa64e0ab51f0f88.jpg"
+			},
+			{
+				"id": 5,
+				"name": "Haricot",
+				"price": 11,
+				"description": "Une Soupe aux haricots",
+				"options": [],
+				"image": "https://assets.tmecosys.com/image/upload/t_web600x528/img/recipe/ras/Assets/b978afa3-0148-41a3-9b80-556c1a8e730e/Derivates/8042cbe1-fcf1-4f5f-87ed-7ac62e7731d5.jpg"
+			},
+			{
+				"id": 6,
+				"name": "Riz Djerbien",
+				"price": 10,
+				"description": "Une spécialité culinaire tunisienne",
+				"options": [],
+				"image": "https://www.tunisienumerique.com/wp-content/uploads/2020/05/rouz-jerbi.png"
+			},
+			{
+				"id": 7,
+				"name": "Tête Mouton Roti",
+				"price": 15,
+				"description": "Une Tête Mouton Roti dans un four",
+				"options": [],
+				"image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjp0GkhjtWHkP3becWPGA-jZVTRf48iZHJcy112aPeP4yOQ4fPug226Lor9OAMIAdTIxtzyoeX5gKLpvTbL8NUAovPvnBxUCSC0lvcTR0TJsDeU4sL_kgBG51WhaPHpDcP08ssIqTI_8qI/s1600/tetemoton.jpg"
+			},
+			{
+				"id": 8,
+				"name": "Couscous à la viande",
+				"price": 18,
+				"description": "Couscous à la viande de Mouton",
+				"options": [],
+				"image": "https://scontent.ftun10-2.fna.fbcdn.net/v/t39.30808-6/473677956_1031760632316818_8251412779376146894_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=brINHldvM4oQ7kNvgGlff6X&_nc_oc=AdguiSmHRDSr1gqj0UXsaRWUlvvyKCMOnfKURX3y9PDhllNPACZNYKkLisAzba4sgCw&_nc_zt=23&_nc_ht=scontent.ftun10-2.fna&_nc_gid=ALLKxKsDwRxGFd9X52FLisA&oh=00_AYARdIeE90ddtAqG3aifM9d14C1zixDxfAPBl68B_D0low&oe=67B175A9"
+			},
+			{
+				"id": 9,
+				"name": "Couscous à la Mouton au four",
+				"price": 18,
+				"description": "Couscous à la viande de Mouton prépare au four",
+				"options": [],
+				"image": "https://www.la-cuisine-marocaine.com/photos-recettes/01-couscous-belboula-a-la-tete-de-mouton.jpg"
+			},
+			{
+				"id": 10,
+				"name": "Plat Escalope",
+				"price": 14,
+				"description": "Un Plat au escalope",
+				"options": [],
+				"image": "https://i0.wp.com/ouvadelivery.com/wp-content/uploads/2023/01/plat-escalope.jpg?fit=2048%2C1280&ssl=1"
+			},
+			{
+				"id": 11,
+				"name": "Plat Viande Grillé",
+				"price": 25,
+				"description": "Un Plat au viande de mouton grillé",
+				"options": [],
+				"image": "https://www.recettes.cuisinefestive.com/wp-content/uploads/2019/07/cotelettes-agneau.jpg"
+			},
+			{
+				"id": 12,
+				"name": "Plat de Foie Grillé",
+				"price": 25,
+				"description": "Un Plat au foie de mouton grillé",
+				"options": [],
+				"image": "https://i.pinimg.com/736x/f0/2b/ec/f02bec83ce2b0c6a36ec1b590329787b.jpg"
+			},
+			{
+				"id": 13,
+				"name": "Plat Grillades mixtes",
+				"price": 27,
+				"description": "Un Plat au viandes grillades mixtes",
+				"options": [],
+				"image": "https://i.pinimg.com/736x/f0/2b/ec/f02bec83ce2b0c6a36ec1b590329787b.jpg"
+			},
+			{
+				"id": 14,
+				"name": "Plat Poisson",
+				"price": 18,
+				"description": "Un Plat au Poisson",
+				"options": [],
+				"image": "https://scontent.ftun10-1.fna.fbcdn.net/v/t39.30808-6/284540746_5447897428578015_8470176144623225748_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=xJtkUk8jX1MQ7kNvgHaxuMU&_nc_oc=AdgIE_Pcj5FB4RyPYlPG3DoT6iPTA9H2wtSjIp6Xru-Om2a9CgsPJL6BsNDivDJvWgM&_nc_zt=23&_nc_ht=scontent.ftun10-1.fna&_nc_gid=AVVUrZvhckYfQkeLLoTX7On&oh=00_AYA7ICd2IoagVftzylWSOgb2v0zAlVa4lMwmtFImK-uqew&oe=67B16E94"
+			},
+			{
+				"id": 15,
+				"name": "Sandwiche Kwika",
+				"price": 5,
+				"description": "Sandwiche au Kwika",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					}
+				],
+				"image": "https://njiblek.com/assets/img/items/1686563177SgZq5yekHj.jpg"
+			},
+			{
+				"id": 16,
+				"name": "Sandwiche Kafteji",
+				"price": 4,
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					}
+				],
+				"description": "Sandwiche au Kafteji",
+				"image": "https://scontent.ftun10-1.fna.fbcdn.net/v/t39.30808-6/453869812_1019950380140982_8235182700960282814_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=uJjW5bHOSGQQ7kNvgE6w1J6&_nc_oc=AdhIYI_Cq-nAtHyEJGtwzbwmQlwekQ2kQbIs1ta2Tb6Kbvz4RnPE6h6Q3WzwtrhekQg&_nc_zt=23&_nc_ht=scontent.ftun10-1.fna&_nc_gid=AFk5XLNx90uoqBfyWqRUEfb&oh=00_AYCAdqD3FlLUhN0A1Od7F3hXL1nwLrIitDAdsxQ4LSkx5w&oe=67B18472"
+			},
+			{
+				"id": 17,
+				"name": "Sandwiche Merguez",
+				"price": 5,
+				"description": "Sandwiche au Merguez",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					}
+				],
+				"image": "https://ozacalive.com/wp-content/uploads/2024/04/Sandwich-merguez.jpg"
+			},
+			{
+				"id": 18,
+				"name": "Sandwiche Escalope",
+				"price": 5,
+				"description": "Sandwiche au Escalope",
+				"options": [
+					{
+						"name": "- 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "+ 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Sans 7ar",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Mayonnaise",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "oignon",
+						"additionalPrice": 0,
+						"status": false
+					}
+				],
+				"image": "https://img.over-blog-kiwi.com/2/07/82/79/20161019/ob_88687b_20161015-131840.jpg"
+			},
+			{
+				"id": 19,
+				"name": "Boisson Gazeuse 1.5L",
+				"price": 3.5,
+				"description": "",
+				"options": [
+					{
+						"name": "Fanta",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Coca-Cola",
+						"additionalPrice": 0,
+						"status": false
+					},
+					{
+						"name": "Boga",
+						"additionalPrice": 0,
+						"status": false
+					}
+				],
+				"image": "https://c7.alamy.com/compfr/2hnnybb/bouteilles-de-boissons-gazeuses-global-brands-2hnnybb.jpg"
+			},
+			{
+				"id": 20,
+				"name": "Eau Minérale 1.5L",
+				"price": 1.5,
+				"description": "",
+				"options": [],
+				"image": "https://novatistn-214db.kxcdn.com/33780-large_default/pack-de-6-bouteilles-eau-minerale-hayet-15l.webp"
+			}
+		],
+		"averageRating": 0,
+		"name": "Restaurant Atef",
+		"latitude": 33.457640,
+		"longitude": 9.023157,
+		"totalReviews": 0,
+		"reviews": [],
+		"totalRatings": 0,
+		"rating": 0
+	}

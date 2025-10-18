@@ -1,0 +1,35 @@
+{
+  "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+  "connected": true,
+  "currentOrder": "",
+  "latitude": 33.456848, 
+  "longitude": 9.024385,
+  "name": "Marella",
+  "phone": "+21692322687",
+  "phoneNumber": "+21692322687",
+  "userName":"Aymen Karim",
+  "rating": 0,
+  "reviews": [
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    },
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    }
+  ],
+  "selectedGender": "Male",
+  "status": "available",
+  "statusAvailable": true,
+  "token": "",
+  "totalRatings": 0,
+  "totalReviews": 0,
+  "type": "restaurant",
+    "updated_at": "2025-09-02T14:35:20+01:00"
+
+}

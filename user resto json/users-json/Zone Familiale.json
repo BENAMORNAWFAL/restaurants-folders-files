@@ -1,0 +1,35 @@
+{
+  "adress": "Douz, kebili Gouvernorate, Tunisia",
+  "connected": true,
+  "currentOrder": "",
+  "latitude": 0,
+  "longitude": 0, 
+  "name": "Zone Familiale",
+  "phone": "+21694929575",
+  "phoneNumber": "+21694929575",
+  "userName":"Abdallah ZefZef",
+  "rating": 0,
+  "reviews": [
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    },
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    }
+  ],
+  "selectedGender": "Male",
+  "status": "available",
+  "statusAvailable": true,
+  "token": "",
+  "totalRatings": 0,
+  "totalReviews": 0,
+  "type": "restaurant",
+    "updated_at": "2025-09-02T14:35:20+01:00"
+
+}

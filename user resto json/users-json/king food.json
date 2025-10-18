@@ -1,0 +1,35 @@
+{
+  "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+  "connected": true,
+  "currentOrder": "",
+  "latitude": 33.463309, 
+  "longitude": 9.023357,
+  "name": "King Food",
+  "phone": "+21693998730",
+  "phoneNumber": "+21693998730",
+  "userName":"Jihed Khalfallah",
+  "rating": 0,
+  "reviews": [
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    },
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    }
+  ],
+  "selectedGender": "Male",
+  "status": "available",
+  "statusAvailable": true,
+  "token": "",
+  "totalRatings": 0,
+  "totalReviews": 0,
+  "type": "restaurant",
+    "updated_at": "2025-09-02T14:35:20+01:00"
+
+}

@@ -1,0 +1,35 @@
+{
+  "adress": "Douz, Kkebili Gouvernorate, Tunisia",
+  "connected": true,
+  "currentOrder": "",
+  "latitude": 33.458024, 
+  "longitude": 9.021865,
+  "name": "Restaurant Atef",
+  "phone": "+21696397389",
+  "phoneNumber": "+21696397389",
+  "userName":"Atef Toumi",
+  "rating": 0,
+  "reviews": [
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    },
+    {
+      "comment": "",
+      "rating": 0,
+      "timestamp": "",
+      "userName": ""
+    }
+  ],
+  "selectedGender": "Male",
+  "status": "available",
+  "statusAvailable": true,
+  "token": "",
+  "totalRatings": 0,
+  "totalReviews": 0,
+  "type": "restaurant",
+    "updated_at": "2025-09-02T14:35:20+01:00"
+
+}

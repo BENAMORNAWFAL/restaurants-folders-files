@@ -1,0 +1,611 @@
+    {
+        "id": "R0009",
+        "description": "Un restaurant de fast food à Douz City",
+        "categoryId": "01",
+        "image": "https://scontent.ftun10-2.fna.fbcdn.net/v/t39.30808-6/417412704_366361386340113_7479481749143751234_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=-Xu_GTaCTosQ7kNvgFP08rA&_nc_oc=Adg_i3YANv8QcZADouxH0UuWuIBm2JUshYLrIA2m6ZL16hRYJ2JRAQpI_g0JT_fCdlY&_nc_zt=23&_nc_ht=scontent.ftun10-2.fna&_nc_gid=AGN6rGOaaVkhFrq-lB3Ek03&oh=00_AYBVQxl3QE39QdeWqQJZPiTPZqKqyXdixEz9MZY9PWEAPg&oe=67C37606",
+        "location": "Douz, Kebili Governorate, Tunisia",
+        "workHours": {
+            "timeClose": "10 PM",
+            "dayStart": "Monday",
+            "timeOpen": "10 AM",
+            "dayEnd": "Saturday "
+        },
+        "dishes": [
+            [
+                {
+                    "id": 0,
+                    "name": "صحن شاورما",
+                    "price": 13,
+                    "description": "صحن شاورما",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 1,
+                    "name": "صحن مرقاز",
+                    "price": 12,
+                    "description": "صحن مرقاز",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 2,
+                    "name": "صحن ميكست",
+                    "price": 22,
+                    "description": "صحن ميكست",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 3,
+                    "name": "دجاج مشوي (كاملة)",
+                    "price": 25,
+                    "description": "دجاج مشوي (كاملة)",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 4,
+                    "name": "دجاج مشوي (1/2)",
+                    "price": 16,
+                    "description": "دجاج مشوي (1/2)",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 5,
+                    "name": "دجاج مشوي (1/4)",
+                    "price": 10,
+                    "description": "دجاج مشوي (1/4)",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 6,
+                    "name": "دجاج على الطاولة",
+                    "price": 30,
+                    "description": "دجاج على الطاولة",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 7,
+                    "name": "روز جربي",
+                    "price": 7,
+                    "description": "روز جربي",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 8,
+                    "name": "شطر راس مصلي",
+                    "price": 14,
+                    "description": "شطر راس مصلي",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 9,
+                    "name": "كبدة دجاج",
+                    "price": 14,
+                    "description": "كبدة دجاج",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 10,
+                    "name": "كبدة علوش",
+                    "price": 18,
+                    "description": "كبدة علوش",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 11,
+                    "name": "صحن تونسي",
+                    "price": 7.5,
+                    "description": "صحن تونسي",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 12,
+                    "name": "صحن كفتاحي",
+                    "price": 6.5,
+                    "description": "صحن كفتاحي",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 13,
+                    "name": "مقرونة",
+                    "price": 6,
+                    "description": "مقرونة",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 14,
+                    "name": "صحن استكالوب",
+                    "price": 14,
+                    "description": "صحن استكالوب",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 15,
+                    "name": "صحن استكالوب باني",
+                    "price": 15,
+                    "description": "صحن استكالوب باني",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 16,
+                    "name": "صحن كوردون يلي",
+                    "price": 15,
+                    "description": "صحن كوردون يلي",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 17,
+                    "name": "صحن حوت وراطة",
+                    "price": 17,
+                    "description": "صحن حوت وراطة",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 18,
+                    "name": " صحن حوت فاروس",
+                    "price": 18,
+                    "description": "صحن حوت فاروس",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 19,
+                    "name": "صحن عجة عادية",
+                    "price": 6,
+                    "description": "صحن عجة عادية",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 20,
+                    "name": "صحن عجة اسكالوب",
+                    "price": 9,
+                    "description": "صحن عجة اسكالوب",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 21,
+                    "name": "صحن عجة ميكست",
+                    "price": 11,
+                    "description": "صحن عجة ميكست",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 22,
+                    "name": "صحن عجة مرقاز",
+                    "price": 9,
+                    "description": "صحن عجة مرقاز",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 23,
+                    "name": "ساندويتش اسكالوب",
+                    "price": 6.5,
+                    "description": "ساندويتش اسكالوب",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 24,
+                    "name": "ساندويتش شاورما",
+                    "price": 6,
+                    "description": "ساندويتش شاورما",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 25,
+                    "name": "ساندويتش مرقاز",
+                    "price": 6.5,
+                    "description": "ساندويتش مرقاز",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 26,
+                    "name": "ساندويتش كبدة",
+                    "price": 6.5,
+                    "description": "ساندويتش كبدة",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 27,
+                    "name": "ساندويتش السكانوب باني",
+                    "price": 6.5,
+                    "description": "ساندويتش السكانوب باني",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 28,
+                    "name": "ساندويتش كوردون بلي",
+                    "price": 6.5,
+                    "description": "ساندويتش كوردون بلي",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 29,
+                    "name": "ساندويتش تن",
+                    "price": 5,
+                    "description": "ساندويتش تن",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 30,
+                    "name": "ساندويتش عفتاجي",
+                    "price": 4.5,
+                    "description": "ساندويتش عفتاجي",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 31,
+                    "name": "ساندويتش ميكست",
+                    "price": 8,
+                    "description": "ساندويتش ميكست",
+                    "options": [
+                        {
+                            "name": "- 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "+ 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Sans 7ar",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "Mayonnaise",
+                            "additionalPrice": 0,
+                            "status": false
+                        },
+                        {
+                            "name": "oignon",
+                            "additionalPrice": 0,
+                            "status": false
+                        }
+                    ],
+                    "image": ""
+                },
+                {
+                    "id": 32,
+                    "name": "طاجين",
+                    "price": 1.5,
+                    "description": "طاجين",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 33,
+                    "name": "بريك",
+                    "price": 2,
+                    "description": "بريك",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 34,
+                    "name": "عضمة",
+                    "price": 0.5,
+                    "description": "عضمة",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 35,
+                    "name": "فروماج سبيسيال",
+                    "price": 1,
+                    "description": "فروماج سبيسيال",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 36,
+                    "name": "فروماج موزاريلا",
+                    "price": 1,
+                    "description": "فروماج موزاريلا",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 37,
+                    "name": "فريت",
+                    "price": 1.5,
+                    "description": "فريت",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 38,
+                    "name": "قازوز 24 صل",
+                    "price": 2,
+                    "description": "قازوز 24 صل",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 39,
+                    "name": "قازوز 33 صل",
+                    "price": 2.5,
+                    "description": "قازوز 33 صل",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 40,
+                    "name": "قازوز 1ل",
+                    "price": 3,
+                    "description": "قازوز 1ل",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 41,
+                    "name": "ماء 0.5ل",
+                    "price": 1,
+                    "description": "ماء 0.5ل",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 42,
+                    "name": "ماء 1.5ل",
+                    "price": 1.5,
+                    "description": "ماء 1.5ل",
+                    "options": [],
+                    "image": ""
+                },
+                {
+                    "id": 43,
+                    "name": "عصير",
+                    "price": 1.5,
+                    "description": "عصير",
+                    "options": [],
+                    "image": ""
+                }
+            ]
+        ],
+        "averageRating": 0,
+        "name": "Magic Food",
+        "latitude": 33.459303,
+        "longitude": 9.021305,
+        "totalReviews": 0,
+        "reviews": [],
+        "totalRatings": 0,
+        "rating": 0
+    }
